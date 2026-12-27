@@ -1,0 +1,33 @@
+{
+ "n": 4796,
+ "name": "Theatre Production Organizer",
+ "function": "theatre production organizer with cards, collections, records and shared responsibilities",
+ "palette": "#a0c4ff",
+ "layout": "apron",
+ "port": 47960,
+ "defaults": [
+  54.0,
+  13.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  40.5,
+  4.05,
+  33.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (production tasks)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"30\" width=\"72\" height=\"56\" rx=\"8\" fill=\"none\" stroke=\"#a0c4ff\" stroke-width=\"6\"/><path d=\"M24 48 h72 M42 30 v56 M78 30 v56\" stroke=\"#a0c4ff\" stroke-width=\"5\"/><circle cx=\"60\" cy=\"66\" r=\"7\" fill=\"#a0c4ff\"/></svg>"
+}
